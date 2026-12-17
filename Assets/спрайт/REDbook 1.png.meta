@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a4b62ee47b6a5b045898faab73f59140
+guid: ae270f6787282914da3432d7e6cad951
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5782069647328874757
-    second: background_bookshelf_0
+      213: -6291919276157832974
+    second: REDbook 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: background_bookshelf_0
+      name: REDbook 1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1920
-        height: 1080
+        x: 653
+        y: 407
+        width: 48
+        height: 127
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +143,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bfee46c5a46f1cfa0800000000000000
-      internalID: -5782069647328874757
+      spriteID: 2f0fd2d11cc9ea8a0800000000000000
+      internalID: -6291919276157832974
       vertices: []
       indices: 
       edges: []
@@ -163,7 +163,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      background_bookshelf_0: -5782069647328874757
+      REDbook 1_0: -6291919276157832974
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
